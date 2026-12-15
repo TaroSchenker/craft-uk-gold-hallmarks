@@ -1,0 +1,53 @@
+{
+  "name": "londongoldexchange/craft-uk-gold-hallmarks",
+  "description": "Offline UK Hallmarking Act 1973 gold fineness decoder, four UK Assay Offices reference, Royal Mint coin weights, and caller-supplied-spot scrap gold calculator for Craft CMS.",
+  "type": "craft-plugin",
+  "version": "1.0.0",
+  "license": "MIT",
+  "homepage": "https://londongoldexchange.co.uk/",
+  "keywords": [
+    "craft",
+    "cms",
+    "craftcms",
+    "craft-plugin",
+    "gold",
+    "hallmarks",
+    "uk-hallmarking",
+    "scrap-gold",
+    "sovereign",
+    "twig"
+  ],
+  "authors": [
+    {
+      "name": "Taro Schenker",
+      "email": "contact@londongoldexchange.co.uk",
+      "homepage": "https://londongoldexchange.co.uk/"
+    }
+  ],
+  "support": {
+    "email": "contact@londongoldexchange.co.uk",
+    "docs": "https://londongoldexchange.co.uk/developers",
+    "source": "https://github.com/TaroSchenker/craft-uk-gold-hallmarks",
+    "issues": "https://github.com/TaroSchenker/craft-uk-gold-hallmarks/issues"
+  },
+  "require": {
+    "php": ">=8.0.2",
+    "craftcms/cms": "^4.0 || ^5.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "londongoldexchange\\ukgoldhallmarks\\": "src/"
+    }
+  },
+  "extra": {
+    "name": "UK Gold Hallmarks & Scrap Calculator",
+    "handle": "uk-gold-hallmarks",
+    "developer": "London Gold Exchange",
+    "developerUrl": "https://londongoldexchange.co.uk/",
+    "documentationUrl": "https://londongoldexchange.co.uk/developers",
+    "changelogUrl": "https://raw.githubusercontent.com/TaroSchenker/craft-uk-gold-hallmarks/main/CHANGELOG.md",
+    "hasCpSettings": false,
+    "hasCpSection": false,
+    "class": "londongoldexchange\\ukgoldhallmarks\\Plugin"
+  }
+}

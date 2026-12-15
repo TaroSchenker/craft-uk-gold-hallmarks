@@ -1,0 +1,421 @@
+{
+	"schemaVersion": "1.0.0",
+	"currency": {
+		"code": "GBP",
+		"symbol": "£",
+		"locale": "en-GB"
+	},
+	"constants": {
+		"troyOunceGrams": 31.1035,
+		"pennyweightGrams": 1.555175,
+		"tolaGrams": 11.6638,
+		"typicalScrapPayoutMinRate": 0.75,
+		"typicalScrapPayoutMaxRate": 0.84,
+		"defaultSpotPerGramGbp": 90
+	},
+	"weightUnits": [
+		{
+			"key": "g",
+			"label": "Grams (g)",
+			"shortLabel": "g",
+			"gramsPerUnit": 1
+		},
+		{
+			"key": "oz",
+			"label": "Troy Ounces (ozt)",
+			"shortLabel": "ozt",
+			"gramsPerUnit": 31.1035
+		},
+		{
+			"key": "dwt",
+			"label": "Pennyweights (dwt)",
+			"shortLabel": "dwt",
+			"gramsPerUnit": 1.555175
+		},
+		{
+			"key": "tola",
+			"label": "Tola",
+			"shortLabel": "tola",
+			"gramsPerUnit": 11.6638
+		}
+	],
+	"ukHallmarkingLaw": {
+		"legislation": "Hallmarking Act 1973",
+		"exemptBelowGrams": 1,
+		"goldSurroundShape": "Elongated octagon (chamfered rectangle)",
+		"compulsoryMarks": [
+			"Sponsor's (maker's) mark",
+			"Millesimal fineness mark",
+			"Assay Office town mark"
+		],
+		"optionalMarks": [
+			"Date letter (optional since 1999)",
+			"Traditional fineness symbol / crown (optional since 1999)"
+		]
+	},
+	"caratOrder": [
+		"9ct",
+		"14ct",
+		"18ct",
+		"22ct",
+		"24ct"
+	],
+	"carats": {
+		"9ct": {
+			"carat": "9ct",
+			"caratNumber": 9,
+			"fineness": "375",
+			"purity": 0.375,
+			"purityPercent": 37.5,
+			"ukLegalStandard": true,
+			"ukHallmarkExemptBelowGrams": 1,
+			"goldSurroundShape": "Elongated octagon (chamfered rectangle)",
+			"commonName": "9 carat gold",
+			"ukPrevalence": "Very common — UK high-street standard",
+			"alloyNotes": "37.5% pure gold, 62.5% alloy metals (typically copper, silver, and zinc).",
+			"typicalUses": [
+				"Everyday UK jewellery",
+				"Wedding bands",
+				"Chains and bracelets",
+				"Signet rings"
+			]
+		},
+		"14ct": {
+			"carat": "14ct",
+			"caratNumber": 14,
+			"fineness": "585",
+			"purity": 0.585,
+			"purityPercent": 58.5,
+			"ukLegalStandard": true,
+			"ukHallmarkExemptBelowGrams": 1,
+			"goldSurroundShape": "Elongated octagon (chamfered rectangle)",
+			"commonName": "14 carat gold",
+			"ukPrevalence": "Common on imported European and North American jewellery",
+			"alloyNotes": "58.5% pure gold, 41.5% alloy metals balancing rich colour and durability.",
+			"typicalUses": [
+				"Engagement rings",
+				"Fine European and US jewellery",
+				"Watch cases"
+			]
+		},
+		"18ct": {
+			"carat": "18ct",
+			"caratNumber": 18,
+			"fineness": "750",
+			"purity": 0.75,
+			"purityPercent": 75.0,
+			"ukLegalStandard": true,
+			"ukHallmarkExemptBelowGrams": 1,
+			"goldSurroundShape": "Elongated octagon (chamfered rectangle)",
+			"commonName": "18 carat gold",
+			"ukPrevalence": "Common — UK fine and luxury jewellery standard",
+			"alloyNotes": "75.0% pure gold, 25.0% alloy metals (silver, copper, or palladium for white gold).",
+			"typicalUses": [
+				"Fine jewellery",
+				"Engagement and wedding rings",
+				"Luxury watch cases"
+			]
+		},
+		"22ct": {
+			"carat": "22ct",
+			"caratNumber": 22,
+			"fineness": "916",
+			"purity": 0.916,
+			"purityPercent": 91.6,
+			"ukLegalStandard": true,
+			"ukHallmarkExemptBelowGrams": 1,
+			"goldSurroundShape": "Elongated octagon (chamfered rectangle)",
+			"commonName": "22 carat gold",
+			"ukPrevalence": "Specialist — South Asian jewellery and British Gold Sovereigns",
+			"alloyNotes": "91.6% pure gold, 8.4% alloy metals (usually copper and silver for hardness).",
+			"typicalUses": [
+				"Gold Sovereign coins",
+				"Krugerrands",
+				"South Asian and Middle Eastern wedding jewellery"
+			]
+		},
+		"24ct": {
+			"carat": "24ct",
+			"caratNumber": 24,
+			"fineness": "999",
+			"purity": 0.999,
+			"purityPercent": 99.9,
+			"ukLegalStandard": true,
+			"ukHallmarkExemptBelowGrams": 1,
+			"goldSurroundShape": "Elongated octagon (chamfered rectangle)",
+			"commonName": "24 carat fine gold",
+			"ukPrevalence": "Investment bullion bars and coins (rare in everyday UK jewellery)",
+			"alloyNotes": "99.9% pure gold (investment bars often 999.9 four-nines fine); too soft for most gem settings.",
+			"typicalUses": [
+				"Investment gold bars",
+				"UK Gold Britannia coins (2013 onwards)",
+				"Fine gold ingots"
+			]
+		}
+	},
+	"hallmarkOrder": [
+		"375",
+		"585",
+		"750",
+		"916",
+		"990",
+		"999",
+		"999.9",
+		"417",
+		"333",
+		"625"
+	],
+	"hallmarks": {
+		"375": {
+			"fineness": "375",
+			"carat": "9ct",
+			"caratLabel": "9ct (UK statutory)",
+			"purity": 0.375,
+			"purityPercent": 37.5,
+			"ukLegalStandard": true,
+			"category": "uk_statutory",
+			"notes": "9 carat gold (375 parts per thousand). Very common — UK high-street standard. 37.5% pure gold, 62.5% alloy metals (typically copper, silver, and zinc).",
+			"typicalUses": [
+				"Everyday UK jewellery",
+				"Wedding bands",
+				"Chains and bracelets",
+				"Signet rings"
+			]
+		},
+		"585": {
+			"fineness": "585",
+			"carat": "14ct",
+			"caratLabel": "14ct (UK statutory)",
+			"purity": 0.585,
+			"purityPercent": 58.5,
+			"ukLegalStandard": true,
+			"category": "uk_statutory",
+			"notes": "14 carat gold (585 parts per thousand). Common on imported European and North American jewellery. 58.5% pure gold, 41.5% alloy metals balancing rich colour and durability.",
+			"typicalUses": [
+				"Engagement rings",
+				"Fine European and US jewellery",
+				"Watch cases"
+			]
+		},
+		"750": {
+			"fineness": "750",
+			"carat": "18ct",
+			"caratLabel": "18ct (UK statutory)",
+			"purity": 0.75,
+			"purityPercent": 75.0,
+			"ukLegalStandard": true,
+			"category": "uk_statutory",
+			"notes": "18 carat gold (750 parts per thousand). Common — UK fine and luxury jewellery standard. 75.0% pure gold, 25.0% alloy metals (silver, copper, or palladium for white gold).",
+			"typicalUses": [
+				"Fine jewellery",
+				"Engagement and wedding rings",
+				"Luxury watch cases"
+			]
+		},
+		"916": {
+			"fineness": "916",
+			"carat": "22ct",
+			"caratLabel": "22ct (UK statutory)",
+			"purity": 0.916,
+			"purityPercent": 91.6,
+			"ukLegalStandard": true,
+			"category": "uk_statutory",
+			"notes": "22 carat gold (916 parts per thousand). Specialist — South Asian jewellery and British Gold Sovereigns. 91.6% pure gold, 8.4% alloy metals (usually copper and silver for hardness).",
+			"typicalUses": [
+				"Gold Sovereign coins",
+				"Krugerrands",
+				"South Asian and Middle Eastern wedding jewellery"
+			]
+		},
+		"990": {
+			"fineness": "990",
+			"carat": "23.76ct",
+			"caratLabel": "23.76ct (990 fine gold)",
+			"purity": 0.99,
+			"purityPercent": 99.0,
+			"ukLegalStandard": true,
+			"category": "uk_statutory",
+			"notes": "Recognised UK millesimal standard added in 1999; rarely struck in practice.",
+			"typicalUses": [
+				"Specialist high-purity Asian gold pieces"
+			]
+		},
+		"999": {
+			"fineness": "999",
+			"carat": "24ct",
+			"caratLabel": "24ct (UK statutory)",
+			"purity": 0.999,
+			"purityPercent": 99.9,
+			"ukLegalStandard": true,
+			"category": "uk_statutory",
+			"notes": "24 carat fine gold (999 parts per thousand). Investment bullion bars and coins (rare in everyday UK jewellery). 99.9% pure gold; too soft for most gem settings.",
+			"typicalUses": [
+				"Investment gold bars",
+				"UK Gold Britannia coins (2013 onwards)",
+				"Fine gold ingots"
+			]
+		},
+		"999.9": {
+			"fineness": "999.9",
+			"carat": "24ct",
+			"caratLabel": "24ct (four-nines fine)",
+			"purity": 0.9999,
+			"purityPercent": 99.99,
+			"ukLegalStandard": true,
+			"category": "bullion_refinery",
+			"notes": "Investment bullion refinery standard (99.99% fine gold). Hallmarked at 999 under UK law if submitted.",
+			"typicalUses": [
+				"Good Delivery and investment gold bars",
+				"Royal Mint Gold Britannias (since 2013)"
+			]
+		},
+		"417": {
+			"fineness": "417",
+			"carat": "10ct",
+			"caratLabel": "10ct (US/import)",
+			"purity": 0.417,
+			"purityPercent": 41.7,
+			"ukLegalStandard": false,
+			"category": "non_uk_comparison",
+			"notes": "Common North American standard, not a statutory UK Assay Office fineness mark (often hallmarked as 375/9ct if submitted in the UK).",
+			"typicalUses": [
+				"Imported North American rings and chains"
+			]
+		},
+		"333": {
+			"fineness": "333",
+			"carat": "8ct",
+			"caratLabel": "8ct (continental Europe)",
+			"purity": 0.333,
+			"purityPercent": 33.3,
+			"ukLegalStandard": false,
+			"category": "below_uk_minimum",
+			"notes": "Below the UK legal minimum of 375 (9ct); cannot legally be sold as gold in the UK under the Hallmarking Act 1973.",
+			"typicalUses": [
+				"Imported German and continental European jewellery"
+			]
+		},
+		"625": {
+			"fineness": "625",
+			"carat": "15ct",
+			"caratLabel": "15ct (historic UK)",
+			"purity": 0.625,
+			"purityPercent": 62.5,
+			"ukLegalStandard": false,
+			"category": "historic_uk",
+			"notes": "Discontinued UK standard (abolished in 1932); seen only on antique and Victorian jewellery.",
+			"typicalUses": [
+				"Victorian and Edwardian antique jewellery"
+			]
+		}
+	},
+	"assayOffices": [
+		{
+			"id": "london",
+			"office": "London Assay Office",
+			"symbol": "Leopard's Head",
+			"established": 1327,
+			"location": "Goldsmiths' Hall, London EC2"
+		},
+		{
+			"id": "birmingham",
+			"office": "Birmingham Assay Office",
+			"symbol": "Anchor",
+			"established": 1773,
+			"location": "Moreton Street, Birmingham"
+		},
+		{
+			"id": "sheffield",
+			"office": "Sheffield Assay Office",
+			"symbol": "Rose (York Rose)",
+			"established": 1773,
+			"location": "Guardians' Hall, Sheffield"
+		},
+		{
+			"id": "edinburgh",
+			"office": "Edinburgh Assay Office",
+			"symbol": "Castle",
+			"established": 1457,
+			"location": "Goldsmiths' Hall, Edinburgh"
+		}
+	],
+	"coins": [
+		{
+			"slug": "full-sovereign",
+			"name": "Full Sovereign",
+			"carat": "22ct",
+			"fineness": "916.7",
+			"purity": 0.9167,
+			"grossWeightGrams": 7.98,
+			"pureGoldGrams": 7.32,
+			"issuer": "The Royal Mint",
+			"taxNote": "UK legal tender (CGT-exempt for UK residents; investment gold VAT-exempt)."
+		},
+		{
+			"slug": "half-sovereign",
+			"name": "Half Sovereign",
+			"carat": "22ct",
+			"fineness": "916.7",
+			"purity": 0.9167,
+			"grossWeightGrams": 3.99,
+			"pureGoldGrams": 3.66,
+			"issuer": "The Royal Mint",
+			"taxNote": "UK legal tender (CGT-exempt for UK residents; investment gold VAT-exempt)."
+		},
+		{
+			"slug": "quarter-sovereign",
+			"name": "Quarter Sovereign",
+			"carat": "22ct",
+			"fineness": "916.7",
+			"purity": 0.9167,
+			"grossWeightGrams": 1.997,
+			"pureGoldGrams": 1.83,
+			"issuer": "The Royal Mint",
+			"taxNote": "UK legal tender (CGT-exempt for UK residents; investment gold VAT-exempt)."
+		},
+		{
+			"slug": "double-sovereign",
+			"name": "Double Sovereign",
+			"carat": "22ct",
+			"fineness": "916.7",
+			"purity": 0.9167,
+			"grossWeightGrams": 15.98,
+			"pureGoldGrams": 14.64,
+			"issuer": "The Royal Mint",
+			"taxNote": "UK legal tender (CGT-exempt for UK residents; investment gold VAT-exempt)."
+		},
+		{
+			"slug": "five-sovereign",
+			"name": "Five Sovereign",
+			"carat": "22ct",
+			"fineness": "916.7",
+			"purity": 0.9167,
+			"grossWeightGrams": 39.94,
+			"pureGoldGrams": 36.61,
+			"issuer": "The Royal Mint",
+			"taxNote": "UK legal tender (CGT-exempt for UK residents; investment gold VAT-exempt)."
+		},
+		{
+			"slug": "britannia-1oz",
+			"name": "Gold Britannia (1oz)",
+			"carat": "24ct (999.9 fine)",
+			"fineness": "999.9",
+			"purity": 0.9999,
+			"grossWeightGrams": 31.21,
+			"pureGoldGrams": 31.1035,
+			"issuer": "The Royal Mint (2013 onwards)",
+			"taxNote": "UK legal tender (CGT-exempt for UK residents; investment gold VAT-exempt)."
+		},
+		{
+			"slug": "krugerrand-1oz",
+			"name": "Krugerrand (1oz)",
+			"carat": "22ct",
+			"fineness": "916.7",
+			"purity": 0.9167,
+			"grossWeightGrams": 33.93,
+			"pureGoldGrams": 31.1035,
+			"issuer": "South African Mint",
+			"taxNote": "Investment gold bullion coin (not UK legal tender; subject to UK CGT rules)."
+		}
+	]
+}
